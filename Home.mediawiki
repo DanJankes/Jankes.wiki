@@ -1,0 +1,20 @@
+   Pot 1                    Pot 2                   Pot 3           Pot 4                       Pot 5
+1.Legia Warszawa          GKS Tychy            Korona Kielce       Arka Gdynia              Chojniczanka
+2.Sandecja Nowy Sącz      Stal Mielec          Piast Gliwice       Ruch Chorzów             Wisła Puławy
+3.Pogoń Szczecin          Lech Poznań          Cracovia            Zagłębie Sosnowiec       Widzew Łódź
+4.Bytovia Bytów           Podbeskidzie         Stomil Olsztyn      Śląsk Wrocław            Raków Cz.
+5.Lechia Gdańsk           Jagiellonia          Wisła Kraków        Pogoń Siedlce            Polonia Wawa
+6.Termalica               Górnik Łęczna        Górnik Zabrze       MKS Kluczbork            GKS Bełchatów
+7.GKS Katowice            Wisła Płock          Zagłębie Lubin      Chrobry Głogów           Motor Lublin
+8.Miedź Legnica           Olimpia Grudziądz    Wigry Suwałki       Znicz Pruszków           Odra Opole
+
+GRUPA A            GRUPA B           GRUPA C        GRUPA D          GRUPA E      GRUPA F        GRUPA G    
+1.Lechia           Pogoń Sz.        Podbeskidzie    GKS Kat.         Bytovia      Sandecja       Termalica
+2.Górnik Z.        Cracovia         Stomil          Wisła P.         Olimpia      Jagiellonia    GKS Tychy
+3.Wisła K.         Motor            Widzew          Śląsk            Korona       Wigry          MKS Kluczbork
+4.Pogoń Si.        Wisła Puł.       Odra            Zagłębie S.      Arka         Chrobry        Chojniczanka
+GRUPA H            GRUPA I           GRUPA J
+1.Miedź            Legia             Górnik Ł.
+2.Stal             Lech              Piast
+3.Ruch             Zagłębie L.       GKS Beł.
+4.Znicz            Polonia           Raków
